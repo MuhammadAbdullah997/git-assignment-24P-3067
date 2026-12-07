@@ -14,6 +14,7 @@ public class Student {
         for (int m : marks) sum += m;
         return (double) sum / marks.length;
     }
+    // Returns the letter grade on its own line
         public String grade() {
         double avg = average();
 
